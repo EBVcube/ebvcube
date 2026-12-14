@@ -4,7 +4,7 @@
 
 ## Major changes
 
--   ebv_read / ebv_read_bb / ebv_read_shp: support selecting multiple entities. 
+-   ebv_read / ebv_read_bb / ebv_read_shp: support selecting multiple entities
 
 ## Minor changes
 
@@ -21,6 +21,7 @@
     DOI redirect, file downloads) in tryCatch for informative error messages
     
 ## Bug fixes
+
 -   ebv_download / ebv_i_check_url: fix undefined variable used as timeout
     in external URL connection checks
 -   ebvcube-package: complete truncated sentence in package-level documentation
