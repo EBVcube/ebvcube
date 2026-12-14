@@ -246,6 +246,7 @@ ebv_properties <-
     id <- ebv_i_read_att(hdf, 'id', verbose)
     date_created <- ebv_i_read_att(hdf, 'date_created', verbose)
     date_issued <- ebv_i_read_att(hdf, 'date_issued', verbose)
+    product_version <- ebv_i_read_att(hdf, 'product_version', verbose)
     licence <- ebv_i_read_att(hdf, 'license', verbose)
     time_coverage_start <- ebv_i_read_att(hdf, 'time_coverage_start', verbose)
     time_coverage_end <- ebv_i_read_att(hdf, 'time_coverage_end', verbose)
@@ -363,6 +364,7 @@ ebv_properties <-
         'naming_authority' = naming_authority,
         'date_created' = date_created,
         'date_issued' = date_issued,
+        'product_version' = product_version,
         'date_metadata_modified' = date_metadata_modified,
         'date_modified' = date_modified,
         'entity_names' = entity_names,
