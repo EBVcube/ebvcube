@@ -1,36 +1,41 @@
 # ebvcube(development version)
 
+# ebvcube 0.6.0
+
+## Major changes
+
+-   ebv_read / ebv_read_bb / ebv_read_shp: support selecting multiple entities. 
 
 ## Minor changes
 
-- ebv_read() / ebv_read_bb() / ebv_read_shp(): support selecting 
-  multiple entities by name or index. Raster outputs contain one layer per 
-  entity–timestep combination.
+-   ebv_create(\_taxonomy): add new metadata term 'product_version'
+-   ebv_properties: read 'product_version'
+-   ebv_i_entity_indices: new helper function to validate entity selections
+    and resolve their indices
 
 # ebvcube 0.5.3
-
-## Bug fixes
-
--   ebv_download / ebv_i_check_url: fix undefined variable used as timeout
-    in external URL connection checks
--   ebvcube-package: complete truncated sentence in package-level documentation
 
 ## Minor changes
 
 -   ebv_download: wrap external portal calls (dataset list, metadata,
     DOI redirect, file downloads) in tryCatch for informative error messages
+    
+## Bug fixes
+-   ebv_download / ebv_i_check_url: fix undefined variable used as timeout
+    in external URL connection checks
+-   ebvcube-package: complete truncated sentence in package-level documentation
 
 # ebvcube 0.5.2
-
-## Bug fixes
-
--   ebv_create_taxonomy: change 'ebv_spatial\_\*' to 'ebv_geospatial\_\*'
--   ebv_create_taxonomy: if entity names are NA in the CSV throw error
 
 ## Minor changes
 
 -   ebv_create_taxonomy: update help page regarding taxonomy-key
 -   changed package maintainer
+
+## Bug fixes
+
+-   ebv_create_taxonomy: change 'ebv_spatial\_\*' to 'ebv_geospatial\_\*'
+-   ebv_create_taxonomy: if entity names are NA in the CSV throw error
 
 # ebvcube 0.5.1
 
