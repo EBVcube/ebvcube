@@ -1,5 +1,3 @@
-# ebvcube(development version)
-
 # ebvcube 0.6.0
 
 ## Major changes
