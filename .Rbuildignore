@@ -31,6 +31,7 @@
 ^inst/docs/ebvcube_0.5.0.pdf
 ^inst/docs/ebvcube_0.5.1.pdf
 ^inst/docs/ebvcube_0.5.2.pdf
+^inst/docs/ebvcube_0.5.3.pdf
 ^CITATION\.cff$
 ^\.claude$
 ebv_taxonomy_app.R
